@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/EschatiaLabs/Deixis/compare/v0.1.0...v0.1.1) (2026-12-20)
+
+
+### Bug Fixes
+
+* **demo:** make Live screenshot loading ordered and failure-aware ([#51](https://github.com/EschatiaLabs/Deixis/issues/51)) ([0b0b535](https://github.com/EschatiaLabs/Deixis/commit/0b0b53582d2f4d7b6d1d7d2d2270d822927397c7))
+
 ## 0.1.0 (2026-12-13)
 
 
